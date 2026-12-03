@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 54" width="100%" height="100%">
+  <defs>
+    
+    <linearGradient id="edgeFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.92" />
+      <stop offset="5%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="95%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.92" />
+    </linearGradient>
+
+    
+    <linearGradient id="codeTone" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4a4a4a" />
+      <stop offset="20%" stop-color="#ffffff" />
+      <stop offset="38%" stop-color="#808080" />
+      <stop offset="55%" stop-color="#e0e0e0" />
+      <stop offset="75%" stop-color="#ffffff" />
+      <stop offset="90%" stop-color="#6b6b6b" />
+      <stop offset="100%" stop-color="#4a4a4a" />
+    </linearGradient>
+
+    <clipPath id="lineClip">
+      <rect x="0" y="0" width="1200" height="54" rx="4" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .code-slot {
+      font-family: 'Courier New', Courier, monospace;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 4px;
+      fill: url(#codeTone);
+      user-select: none;
+    }
+
+    .slot-a {
+      animation: cycleA 1.4s steps(1, end) infinite;
+    }
+
+    .slot-b {
+      animation: cycleB 1.4s steps(1, end) infinite;
+    }
+
+    .slot-c {
+      animation: cycleC 1.4s steps(1, end) infinite;
+    }
+
+    .slot-d {
+      animation: cycleD 1.4s steps(1, end) infinite;
+    }
+
+    @keyframes cycleA {
+      0%   { opacity: 1; }
+      25%  { opacity: 0; }
+      50%  { opacity: 0; }
+      75%  { opacity: 0; }
+      100% { opacity: 1; }
+    }
+
+    @keyframes cycleB {
+      0%   { opacity: 0; }
+      25%  { opacity: 1; }
+      50%  { opacity: 0; }
+      75%  { opacity: 0; }
+      100% { opacity: 0; }
+    }
+
+    @keyframes cycleC {
+      0%   { opacity: 0; }
+      25%  { opacity: 0; }
+      50%  { opacity: 1; }
+      75%  { opacity: 0; }
+      100% { opacity: 0; }
+    }
+
+    @keyframes cycleD {
+      0%   { opacity: 0; }
+      25%  { opacity: 0; }
+      50%  { opacity: 0; }
+      75%  { opacity: 1; }
+      100% { opacity: 0; }
+    }
+  </style>
+
+  <g clip-path="url(#lineClip)">
+    <rect x="0" y="0" width="1200" height="54" fill="#000000" />
+
+    
+    <text x="14" y="34" class="code-slot slot-a">{ &lt; / &gt; } [ = + * ] ( $ # &amp; ) | ~ ; 0 1 { &lt; / &gt; } [ = + * ] ( $ # &amp; ) | ~ ; 0 1 { &lt; / &gt; } [ = + * ] ( $ # &amp; ) | ~ ; 0 1 { &lt; / &gt; } [ = + * ]</text>
+    <text x="14" y="34" class="code-slot slot-b">[ = + * ] ( $ # &amp; ) | ~ ; 0 1 { &lt; / &gt; } [ = + * ] ( $ # &amp; ) | ~ ; 0 1 { &lt; / &gt; } [ = + * ] ( $ # &amp; ) | ~ ; 0 1 { &lt; / &gt; } [ = + * ] ( $ # &amp; )</text>
+    <text x="14" y="34" class="code-slot slot-c">( $ # &amp; ) | ~ ; 0 1 { &lt; / &gt; } [ = + * ] ( $ # &amp; ) | ~ ; 0 1 { &lt; / &gt; } [ = + * ] ( $ # &amp; ) | ~ ; 0 1 { &lt; / &gt; } [ = + * ] ( $ # &amp; ) | ~ ; 0 1</text>
+    <text x="14" y="34" class="code-slot slot-d">| ~ ; 0 1 { &lt; / &gt; } [ = + * ] ( $ # &amp; ) | ~ ; 0 1 { &lt; / &gt; } [ = + * ] ( $ # &amp; ) | ~ ; 0 1 { &lt; / &gt; } [ = + * ] ( $ # &amp; ) | ~ ; 0 1 { &lt; / &gt; }</text>
+
+    <rect x="0" y="0" width="1200" height="54" fill="url(#edgeFade)" />
+  </g>
+</svg>
