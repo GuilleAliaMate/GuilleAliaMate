@@ -1,0 +1,784 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="100%">
+  <defs>
+    
+    <pattern id="dotMatrix" x="0" y="0" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="4" fill="#050505" />
+      <circle cx="1.15" cy="1.15" r="1.15" fill="#ffffff" />
+      <circle cx="3.15" cy="3.15" r="1.15" fill="#ffffff" />
+    </pattern>
+
+    
+    <pattern id="dotMatrixFine" x="0" y="0" width="3" height="3" patternUnits="userSpaceOnUse">
+      <rect width="3" height="3" fill="#050505" />
+      <circle cx="0.95" cy="0.95" r="0.9" fill="#f0f0f0" />
+      <circle cx="2.45" cy="2.45" r="0.9" fill="#f0f0f0" />
+    </pattern>
+
+    
+    <radialGradient id="centerVignette" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.92" />
+      <stop offset="58%" stop-color="#000000" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.02" />
+    </radialGradient>
+
+    
+    <clipPath id="bannerClip">
+      <rect x="24" y="24" width="1152" height="252" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .matrix-char {
+      font-family: 'Courier New', Courier, monospace;
+      font-size: 11.5px;
+      font-weight: 700;
+      text-anchor: middle;
+      user-select: none;
+    }
+
+    .col-fast {
+      animation: rainFast 6.8s linear infinite;
+    }
+
+    .col-med {
+      animation: rainMed 10s linear infinite;
+    }
+
+    .col-slow {
+      animation: rainSlow 13.5s linear infinite;
+    }
+
+    .glyph-bright {
+      fill: #b8b8b8;
+      animation: glyphPulseBright 2.5s ease-in-out infinite alternate;
+    }
+
+    .glyph-mid {
+      fill: #7a7a7a;
+      animation: glyphPulseMid 3.3s ease-in-out infinite alternate;
+    }
+
+    .glyph-dim {
+      fill: #444444;
+      animation: glyphPulseDim 4.2s ease-in-out infinite alternate;
+    }
+
+    .title-dots {
+      font-family: 'Arial Narrow', 'Roboto Condensed', 'Helvetica Neue', Arial, sans-serif;
+      font-weight: 800;
+      font-size: 86px;
+      fill: url(#dotMatrix);
+      stroke: #ffffff;
+      stroke-width: 0.5px;
+      stroke-opacity: 0.4;
+    }
+
+    .subtitle-dots {
+      font-family: 'Courier New', Courier, monospace;
+      font-weight: 700;
+      font-size: 24px;
+      letter-spacing: 8.5px;
+      fill: url(#dotMatrixFine);
+    }
+
+    @keyframes rainFast {
+      0% { transform: translateY(-130px); }
+      100% { transform: translateY(130px); }
+    }
+
+    @keyframes rainMed {
+      0% { transform: translateY(-110px); }
+      100% { transform: translateY(110px); }
+    }
+
+    @keyframes rainSlow {
+      0% { transform: translateY(-90px); }
+      100% { transform: translateY(90px); }
+    }
+
+    @keyframes glyphPulseBright {
+      0% { opacity: 0.65; }
+      100% { opacity: 1; }
+    }
+
+    @keyframes glyphPulseMid {
+      0% { opacity: 0.45; }
+      100% { opacity: 0.9; }
+    }
+
+    @keyframes glyphPulseDim {
+      0% { opacity: 0.3; }
+      100% { opacity: 0.72; }
+    }
+  </style>
+
+  
+  <rect x="0" y="0" width="1200" height="300" fill="#ffffff" />
+
+  
+  <rect x="24" y="24" width="1152" height="252" fill="#000000" />
+
+  
+  <g clip-path="url(#bannerClip)">
+    
+    <g class="col-fast" style="animation-delay: -0.6s;">
+      <text x="36" y="18" class="matrix-char glyph-bright">@</text>
+      <text x="36" y="30.5" class="matrix-char glyph-bright">#</text>
+      <text x="36" y="43" class="matrix-char glyph-mid">8</text>
+      <text x="36" y="55.5" class="matrix-char glyph-dim">f</text>
+      <text x="36" y="68" class="matrix-char glyph-dim">;</text>
+      <text x="36" y="80.5" class="matrix-char glyph-mid">i</text>
+      <text x="36" y="93" class="matrix-char glyph-bright">%</text>
+      <text x="36" y="105.5" class="matrix-char glyph-bright">@</text>
+      <text x="36" y="118" class="matrix-char glyph-mid">L</text>
+      <text x="36" y="130.5" class="matrix-char glyph-dim">t</text>
+      <text x="36" y="143" class="matrix-char glyph-dim">.</text>
+      <text x="36" y="155.5" class="matrix-char glyph-mid">0</text>
+      <text x="36" y="168" class="matrix-char glyph-bright">#</text>
+      <text x="36" y="180.5" class="matrix-char glyph-bright">8</text>
+      <text x="36" y="193" class="matrix-char glyph-mid">G</text>
+      <text x="36" y="205.5" class="matrix-char glyph-dim">l</text>
+      <text x="36" y="218" class="matrix-char glyph-dim">:</text>
+      <text x="36" y="230.5" class="matrix-char glyph-mid">C</text>
+      <text x="36" y="243" class="matrix-char glyph-bright">@</text>
+      <text x="36" y="255.5" class="matrix-char glyph-bright">%</text>
+      <text x="36" y="268" class="matrix-char glyph-mid">f</text>
+      <text x="36" y="280.5" class="matrix-char glyph-dim">;</text>
+    </g>
+
+    <g class="col-med" style="animation-delay: -2.1s;">
+      <text x="55" y="18" class="matrix-char glyph-mid">l</text>
+      <text x="55" y="30.5" class="matrix-char glyph-bright">8</text>
+      <text x="55" y="43" class="matrix-char glyph-bright">@</text>
+      <text x="55" y="55.5" class="matrix-char glyph-mid">#</text>
+      <text x="55" y="68" class="matrix-char glyph-dim">f</text>
+      <text x="55" y="80.5" class="matrix-char glyph-dim">:</text>
+      <text x="55" y="93" class="matrix-char glyph-mid">i</text>
+      <text x="55" y="105.5" class="matrix-char glyph-bright">%</text>
+      <text x="55" y="118" class="matrix-char glyph-bright">@</text>
+      <text x="55" y="130.5" class="matrix-char glyph-mid">0</text>
+      <text x="55" y="143" class="matrix-char glyph-dim">;</text>
+      <text x="55" y="155.5" class="matrix-char glyph-dim">.</text>
+      <text x="55" y="168" class="matrix-char glyph-mid">t</text>
+      <text x="55" y="180.5" class="matrix-char glyph-bright">#</text>
+      <text x="55" y="193" class="matrix-char glyph-bright">8</text>
+      <text x="55" y="205.5" class="matrix-char glyph-mid">L</text>
+      <text x="55" y="218" class="matrix-char glyph-dim">i</text>
+      <text x="55" y="230.5" class="matrix-char glyph-dim">:</text>
+      <text x="55" y="243" class="matrix-char glyph-mid">C</text>
+      <text x="55" y="255.5" class="matrix-char glyph-bright">@</text>
+      <text x="55" y="268" class="matrix-char glyph-bright">%</text>
+      <text x="55" y="280.5" class="matrix-char glyph-mid">f</text>
+    </g>
+
+    <g class="col-slow" style="animation-delay: -4.4s;">
+      <text x="74" y="18" class="matrix-char glyph-dim">;</text>
+      <text x="74" y="30.5" class="matrix-char glyph-mid">t</text>
+      <text x="74" y="43" class="matrix-char glyph-bright">#</text>
+      <text x="74" y="55.5" class="matrix-char glyph-bright">@</text>
+      <text x="74" y="68" class="matrix-char glyph-mid">8</text>
+      <text x="74" y="80.5" class="matrix-char glyph-dim">i</text>
+      <text x="74" y="93" class="matrix-char glyph-dim">.</text>
+      <text x="74" y="105.5" class="matrix-char glyph-mid">L</text>
+      <text x="74" y="118" class="matrix-char glyph-bright">%</text>
+      <text x="74" y="130.5" class="matrix-char glyph-bright">@</text>
+      <text x="74" y="143" class="matrix-char glyph-mid">G</text>
+      <text x="74" y="155.5" class="matrix-char glyph-dim">l</text>
+      <text x="74" y="168" class="matrix-char glyph-dim">:</text>
+      <text x="74" y="180.5" class="matrix-char glyph-bright">#</text>
+      <text x="74" y="193" class="matrix-char glyph-bright">8</text>
+      <text x="74" y="205.5" class="matrix-char glyph-mid">f</text>
+      <text x="74" y="218" class="matrix-char glyph-dim">;</text>
+      <text x="74" y="230.5" class="matrix-char glyph-dim">.</text>
+      <text x="74" y="243" class="matrix-char glyph-mid">0</text>
+      <text x="74" y="255.5" class="matrix-char glyph-bright">@</text>
+      <text x="74" y="268" class="matrix-char glyph-bright">%</text>
+      <text x="74" y="280.5" class="matrix-char glyph-mid">C</text>
+    </g>
+
+    <g class="col-fast" style="animation-delay: -1.5s;">
+      <text x="93" y="18" class="matrix-char glyph-bright">%</text>
+      <text x="93" y="30.5" class="matrix-char glyph-bright">@</text>
+      <text x="93" y="43" class="matrix-char glyph-mid">0</text>
+      <text x="93" y="55.5" class="matrix-char glyph-dim">l</text>
+      <text x="93" y="68" class="matrix-char glyph-dim">.</text>
+      <text x="93" y="80.5" class="matrix-char glyph-mid">8</text>
+      <text x="93" y="93" class="matrix-char glyph-bright">#</text>
+      <text x="93" y="105.5" class="matrix-char glyph-bright">@</text>
+      <text x="93" y="118" class="matrix-char glyph-mid">f</text>
+      <text x="93" y="130.5" class="matrix-char glyph-dim">;</text>
+      <text x="93" y="143" class="matrix-char glyph-dim">:</text>
+      <text x="93" y="155.5" class="matrix-char glyph-mid">i</text>
+      <text x="93" y="168" class="matrix-char glyph-bright">%</text>
+      <text x="93" y="180.5" class="matrix-char glyph-bright">8</text>
+      <text x="93" y="193" class="matrix-char glyph-mid">L</text>
+      <text x="93" y="205.5" class="matrix-char glyph-dim">t</text>
+      <text x="93" y="218" class="matrix-char glyph-dim">.</text>
+      <text x="93" y="230.5" class="matrix-char glyph-bright">@</text>
+      <text x="93" y="243" class="matrix-char glyph-bright">#</text>
+      <text x="93" y="255.5" class="matrix-char glyph-mid">G</text>
+      <text x="93" y="268" class="matrix-char glyph-dim">l</text>
+      <text x="93" y="280.5" class="matrix-char glyph-dim">;</text>
+    </g>
+
+    <g class="col-med" style="animation-delay: -3.2s;">
+      <text x="112" y="18" class="matrix-char glyph-dim">.</text>
+      <text x="112" y="30.5" class="matrix-char glyph-mid">i</text>
+      <text x="112" y="43" class="matrix-char glyph-bright">%</text>
+      <text x="112" y="55.5" class="matrix-char glyph-bright">@</text>
+      <text x="112" y="68" class="matrix-char glyph-mid">0</text>
+      <text x="112" y="80.5" class="matrix-char glyph-dim">l</text>
+      <text x="112" y="93" class="matrix-char glyph-dim">:</text>
+      <text x="112" y="105.5" class="matrix-char glyph-mid">f</text>
+      <text x="112" y="118" class="matrix-char glyph-bright">#</text>
+      <text x="112" y="130.5" class="matrix-char glyph-bright">8</text>
+      <text x="112" y="143" class="matrix-char glyph-mid">L</text>
+      <text x="112" y="155.5" class="matrix-char glyph-dim">;</text>
+      <text x="112" y="168" class="matrix-char glyph-dim">.</text>
+      <text x="112" y="180.5" class="matrix-char glyph-bright">@</text>
+      <text x="112" y="193" class="matrix-char glyph-bright">%</text>
+      <text x="112" y="205.5" class="matrix-char glyph-mid">C</text>
+      <text x="112" y="218" class="matrix-char glyph-dim">t</text>
+      <text x="112" y="230.5" class="matrix-char glyph-dim">:</text>
+      <text x="112" y="243" class="matrix-char glyph-mid">G</text>
+      <text x="112" y="255.5" class="matrix-char glyph-bright">#</text>
+      <text x="112" y="268" class="matrix-char glyph-bright">8</text>
+      <text x="112" y="280.5" class="matrix-char glyph-mid">i</text>
+    </g>
+
+    <g class="col-slow" style="animation-delay: -5.5s;">
+      <text x="131" y="18" class="matrix-char glyph-mid">8</text>
+      <text x="131" y="30.5" class="matrix-char glyph-bright">@</text>
+      <text x="131" y="43" class="matrix-char glyph-bright">%</text>
+      <text x="131" y="55.5" class="matrix-char glyph-mid">L</text>
+      <text x="131" y="68" class="matrix-char glyph-dim">t</text>
+      <text x="131" y="80.5" class="matrix-char glyph-dim">.</text>
+      <text x="131" y="93" class="matrix-char glyph-mid">0</text>
+      <text x="131" y="105.5" class="matrix-char glyph-bright">#</text>
+      <text x="131" y="118" class="matrix-char glyph-bright">@</text>
+      <text x="131" y="130.5" class="matrix-char glyph-mid">f</text>
+      <text x="131" y="143" class="matrix-char glyph-dim">;</text>
+      <text x="131" y="155.5" class="matrix-char glyph-dim">:</text>
+      <text x="131" y="168" class="matrix-char glyph-mid">i</text>
+      <text x="131" y="180.5" class="matrix-char glyph-bright">8</text>
+      <text x="131" y="193" class="matrix-char glyph-bright">%</text>
+      <text x="131" y="205.5" class="matrix-char glyph-mid">C</text>
+      <text x="131" y="218" class="matrix-char glyph-dim">l</text>
+      <text x="131" y="230.5" class="matrix-char glyph-dim">.</text>
+      <text x="131" y="243" class="matrix-char glyph-bright">#</text>
+      <text x="131" y="255.5" class="matrix-char glyph-bright">@</text>
+      <text x="131" y="268" class="matrix-char glyph-mid">G</text>
+      <text x="131" y="280.5" class="matrix-char glyph-dim">t</text>
+    </g>
+
+    <g class="col-fast" style="animation-delay: -2.7s;">
+      <text x="150" y="18" class="matrix-char glyph-dim">:</text>
+      <text x="150" y="30.5" class="matrix-char glyph-dim">.</text>
+      <text x="150" y="43" class="matrix-char glyph-mid">f</text>
+      <text x="150" y="55.5" class="matrix-char glyph-bright">#</text>
+      <text x="150" y="68" class="matrix-char glyph-bright">@</text>
+      <text x="150" y="80.5" class="matrix-char glyph-mid">8</text>
+      <text x="150" y="93" class="matrix-char glyph-dim">i</text>
+      <text x="150" y="105.5" class="matrix-char glyph-dim">;</text>
+      <text x="150" y="118" class="matrix-char glyph-bright">%</text>
+      <text x="150" y="130.5" class="matrix-char glyph-bright">@</text>
+      <text x="150" y="143" class="matrix-char glyph-mid">0</text>
+      <text x="150" y="155.5" class="matrix-char glyph-dim">L</text>
+      <text x="150" y="168" class="matrix-char glyph-dim">.</text>
+      <text x="150" y="180.5" class="matrix-char glyph-mid">t</text>
+      <text x="150" y="193" class="matrix-char glyph-bright">#</text>
+      <text x="150" y="205.5" class="matrix-char glyph-bright">8</text>
+      <text x="150" y="218" class="matrix-char glyph-mid">C</text>
+      <text x="150" y="230.5" class="matrix-char glyph-dim">l</text>
+      <text x="150" y="243" class="matrix-char glyph-dim">:</text>
+      <text x="150" y="255.5" class="matrix-char glyph-mid">G</text>
+      <text x="150" y="268" class="matrix-char glyph-bright">@</text>
+      <text x="150" y="280.5" class="matrix-char glyph-bright">%</text>
+    </g>
+
+    <g class="col-med" style="animation-delay: -1.1s;">
+      <text x="169" y="18" class="matrix-char glyph-bright">%</text>
+      <text x="169" y="30.5" class="matrix-char glyph-bright">@</text>
+      <text x="169" y="43" class="matrix-char glyph-mid">G</text>
+      <text x="169" y="55.5" class="matrix-char glyph-dim">l</text>
+      <text x="169" y="68" class="matrix-char glyph-dim">.</text>
+      <text x="169" y="80.5" class="matrix-char glyph-mid">t</text>
+      <text x="169" y="93" class="matrix-char glyph-bright">#</text>
+      <text x="169" y="105.5" class="matrix-char glyph-bright">8</text>
+      <text x="169" y="118" class="matrix-char glyph-mid">L</text>
+      <text x="169" y="130.5" class="matrix-char glyph-dim">i</text>
+      <text x="169" y="143" class="matrix-char glyph-dim">;</text>
+      <text x="169" y="155.5" class="matrix-char glyph-mid">0</text>
+      <text x="169" y="168" class="matrix-char glyph-bright">@</text>
+      <text x="169" y="180.5" class="matrix-char glyph-bright">%</text>
+      <text x="169" y="193" class="matrix-char glyph-mid">f</text>
+      <text x="169" y="205.5" class="matrix-char glyph-dim">:</text>
+      <text x="169" y="218" class="matrix-char glyph-dim">.</text>
+      <text x="169" y="230.5" class="matrix-char glyph-mid">C</text>
+      <text x="169" y="243" class="matrix-char glyph-bright">#</text>
+      <text x="169" y="255.5" class="matrix-char glyph-bright">8</text>
+      <text x="169" y="268" class="matrix-char glyph-mid">l</text>
+      <text x="169" y="280.5" class="matrix-char glyph-dim">t</text>
+    </g>
+
+    <g class="col-slow" style="animation-delay: -3.9s;">
+      <text x="188" y="18" class="matrix-char glyph-mid">f</text>
+      <text x="188" y="30.5" class="matrix-char glyph-bright">8</text>
+      <text x="188" y="43" class="matrix-char glyph-bright">@</text>
+      <text x="188" y="55.5" class="matrix-char glyph-mid">#</text>
+      <text x="188" y="68" class="matrix-char glyph-dim">i</text>
+      <text x="188" y="80.5" class="matrix-char glyph-dim">.</text>
+      <text x="188" y="93" class="matrix-char glyph-mid">L</text>
+      <text x="188" y="105.5" class="matrix-char glyph-bright">%</text>
+      <text x="188" y="118" class="matrix-char glyph-bright">@</text>
+      <text x="188" y="130.5" class="matrix-char glyph-mid">0</text>
+      <text x="188" y="143" class="matrix-char glyph-dim">l</text>
+      <text x="188" y="155.5" class="matrix-char glyph-dim">:</text>
+      <text x="188" y="168" class="matrix-char glyph-mid">t</text>
+      <text x="188" y="180.5" class="matrix-char glyph-bright">#</text>
+      <text x="188" y="193" class="matrix-char glyph-bright">8</text>
+      <text x="188" y="205.5" class="matrix-char glyph-mid">G</text>
+      <text x="188" y="218" class="matrix-char glyph-dim">;</text>
+      <text x="188" y="230.5" class="matrix-char glyph-dim">.</text>
+      <text x="188" y="243" class="matrix-char glyph-mid">C</text>
+      <text x="188" y="255.5" class="matrix-char glyph-bright">@</text>
+      <text x="188" y="268" class="matrix-char glyph-bright">%</text>
+      <text x="188" y="280.5" class="matrix-char glyph-mid">f</text>
+    </g>
+
+    <g class="col-fast" style="animation-delay: -5.1s;">
+      <text x="207" y="18" class="matrix-char glyph-dim">.</text>
+      <text x="207" y="30.5" class="matrix-char glyph-dim">:</text>
+      <text x="207" y="43" class="matrix-char glyph-mid">;</text>
+      <text x="207" y="55.5" class="matrix-char glyph-mid">i</text>
+      <text x="207" y="68" class="matrix-char glyph-bright">l</text>
+      <text x="207" y="80.5" class="matrix-char glyph-bright">t</text>
+      <text x="207" y="93" class="matrix-char glyph-bright">@</text>
+      <text x="207" y="105.5" class="matrix-char glyph-mid">8</text>
+      <text x="207" y="118" class="matrix-char glyph-dim">0</text>
+      <text x="207" y="130.5" class="matrix-char glyph-dim">G</text>
+      <text x="207" y="143" class="matrix-char glyph-mid">C</text>
+      <text x="207" y="155.5" class="matrix-char glyph-bright">#</text>
+      <text x="207" y="168" class="matrix-char glyph-bright">%</text>
+      <text x="207" y="180.5" class="matrix-char glyph-mid">f</text>
+      <text x="207" y="193" class="matrix-char glyph-dim">;</text>
+      <text x="207" y="205.5" class="matrix-char glyph-dim">:</text>
+      <text x="207" y="218" class="matrix-char glyph-mid">L</text>
+      <text x="207" y="230.5" class="matrix-char glyph-bright">8</text>
+      <text x="207" y="243" class="matrix-char glyph-bright">@</text>
+      <text x="207" y="255.5" class="matrix-char glyph-mid">t</text>
+      <text x="207" y="268" class="matrix-char glyph-dim">i</text>
+      <text x="207" y="280.5" class="matrix-char glyph-dim">.</text>
+    </g>
+
+    <g class="col-med" style="animation-delay: -1.8s;">
+      <text x="226" y="18" class="matrix-char glyph-bright">@</text>
+      <text x="226" y="30.5" class="matrix-char glyph-bright">%</text>
+      <text x="226" y="43" class="matrix-char glyph-mid">8</text>
+      <text x="226" y="55.5" class="matrix-char glyph-dim">0</text>
+      <text x="226" y="68" class="matrix-char glyph-dim">:</text>
+      <text x="226" y="80.5" class="matrix-char glyph-mid">t</text>
+      <text x="226" y="93" class="matrix-char glyph-bright">#</text>
+      <text x="226" y="105.5" class="matrix-char glyph-bright">@</text>
+      <text x="226" y="118" class="matrix-char glyph-mid">L</text>
+      <text x="226" y="130.5" class="matrix-char glyph-dim">i</text>
+      <text x="226" y="143" class="matrix-char glyph-dim">.</text>
+      <text x="226" y="155.5" class="matrix-char glyph-mid">C</text>
+      <text x="226" y="168" class="matrix-char glyph-bright">8</text>
+      <text x="226" y="180.5" class="matrix-char glyph-mid">f</text>
+      <text x="226" y="193" class="matrix-char glyph-dim">;</text>
+      <text x="226" y="205.5" class="matrix-char glyph-bright">%</text>
+      <text x="226" y="218" class="matrix-char glyph-bright">@</text>
+      <text x="226" y="230.5" class="matrix-char glyph-mid">G</text>
+      <text x="226" y="243" class="matrix-char glyph-dim">l</text>
+      <text x="226" y="255.5" class="matrix-char glyph-dim">:</text>
+      <text x="226" y="268" class="matrix-char glyph-mid">t</text>
+      <text x="226" y="280.5" class="matrix-char glyph-bright">#</text>
+    </g>
+
+    <g class="col-slow" style="animation-delay: -3.5s;">
+      <text x="245" y="18" class="matrix-char glyph-mid">l</text>
+      <text x="245" y="30.5" class="matrix-char glyph-bright">8</text>
+      <text x="245" y="43" class="matrix-char glyph-bright">@</text>
+      <text x="245" y="55.5" class="matrix-char glyph-mid">#</text>
+      <text x="245" y="68" class="matrix-char glyph-dim">f</text>
+      <text x="245" y="80.5" class="matrix-char glyph-dim">:</text>
+      <text x="245" y="93" class="matrix-char glyph-mid">i</text>
+      <text x="245" y="105.5" class="matrix-char glyph-bright">%</text>
+      <text x="245" y="118" class="matrix-char glyph-bright">@</text>
+      <text x="245" y="130.5" class="matrix-char glyph-mid">0</text>
+      <text x="245" y="143" class="matrix-char glyph-dim">;</text>
+      <text x="245" y="155.5" class="matrix-char glyph-dim">.</text>
+      <text x="245" y="168" class="matrix-char glyph-mid">t</text>
+      <text x="245" y="180.5" class="matrix-char glyph-bright">#</text>
+      <text x="245" y="193" class="matrix-char glyph-bright">8</text>
+      <text x="245" y="205.5" class="matrix-char glyph-mid">L</text>
+      <text x="245" y="218" class="matrix-char glyph-dim">i</text>
+      <text x="245" y="230.5" class="matrix-char glyph-dim">:</text>
+      <text x="245" y="243" class="matrix-char glyph-mid">C</text>
+      <text x="245" y="255.5" class="matrix-char glyph-bright">@</text>
+      <text x="245" y="268" class="matrix-char glyph-bright">%</text>
+      <text x="245" y="280.5" class="matrix-char glyph-mid">f</text>
+    </g>
+
+    <g class="col-fast" style="animation-delay: -6.1s;">
+      <text x="264" y="18" class="matrix-char glyph-dim">;</text>
+      <text x="264" y="30.5" class="matrix-char glyph-mid">t</text>
+      <text x="264" y="43" class="matrix-char glyph-bright">#</text>
+      <text x="264" y="55.5" class="matrix-char glyph-bright">@</text>
+      <text x="264" y="68" class="matrix-char glyph-mid">8</text>
+      <text x="264" y="80.5" class="matrix-char glyph-dim">i</text>
+      <text x="264" y="93" class="matrix-char glyph-dim">.</text>
+      <text x="264" y="105.5" class="matrix-char glyph-mid">L</text>
+      <text x="264" y="118" class="matrix-char glyph-bright">%</text>
+      <text x="264" y="130.5" class="matrix-char glyph-bright">@</text>
+      <text x="264" y="143" class="matrix-char glyph-mid">G</text>
+      <text x="264" y="155.5" class="matrix-char glyph-dim">l</text>
+      <text x="264" y="168" class="matrix-char glyph-dim">:</text>
+      <text x="264" y="180.5" class="matrix-char glyph-bright">#</text>
+      <text x="264" y="193" class="matrix-char glyph-bright">8</text>
+      <text x="264" y="205.5" class="matrix-char glyph-mid">f</text>
+      <text x="264" y="218" class="matrix-char glyph-dim">;</text>
+      <text x="264" y="230.5" class="matrix-char glyph-dim">.</text>
+      <text x="264" y="243" class="matrix-char glyph-mid">0</text>
+      <text x="264" y="255.5" class="matrix-char glyph-bright">@</text>
+      <text x="264" y="268" class="matrix-char glyph-bright">%</text>
+      <text x="264" y="280.5" class="matrix-char glyph-mid">C</text>
+    </g>
+
+    
+    <g class="col-fast" style="animation-delay: -1.4s;">
+      <text x="936" y="18" class="matrix-char glyph-bright">@</text>
+      <text x="936" y="30.5" class="matrix-char glyph-bright">#</text>
+      <text x="936" y="43" class="matrix-char glyph-mid">8</text>
+      <text x="936" y="55.5" class="matrix-char glyph-dim">f</text>
+      <text x="936" y="68" class="matrix-char glyph-dim">;</text>
+      <text x="936" y="80.5" class="matrix-char glyph-mid">i</text>
+      <text x="936" y="93" class="matrix-char glyph-bright">%</text>
+      <text x="936" y="105.5" class="matrix-char glyph-bright">@</text>
+      <text x="936" y="118" class="matrix-char glyph-mid">L</text>
+      <text x="936" y="130.5" class="matrix-char glyph-dim">t</text>
+      <text x="936" y="143" class="matrix-char glyph-dim">.</text>
+      <text x="936" y="155.5" class="matrix-char glyph-mid">0</text>
+      <text x="936" y="168" class="matrix-char glyph-bright">#</text>
+      <text x="936" y="180.5" class="matrix-char glyph-bright">8</text>
+      <text x="936" y="193" class="matrix-char glyph-mid">G</text>
+      <text x="936" y="205.5" class="matrix-char glyph-dim">l</text>
+      <text x="936" y="218" class="matrix-char glyph-dim">:</text>
+      <text x="936" y="230.5" class="matrix-char glyph-mid">C</text>
+      <text x="936" y="243" class="matrix-char glyph-bright">@</text>
+      <text x="936" y="255.5" class="matrix-char glyph-bright">%</text>
+      <text x="936" y="268" class="matrix-char glyph-mid">f</text>
+      <text x="936" y="280.5" class="matrix-char glyph-dim">;</text>
+    </g>
+
+    <g class="col-slow" style="animation-delay: -4.8s;">
+      <text x="955" y="18" class="matrix-char glyph-dim">.</text>
+      <text x="955" y="30.5" class="matrix-char glyph-mid">i</text>
+      <text x="955" y="43" class="matrix-char glyph-bright">%</text>
+      <text x="955" y="55.5" class="matrix-char glyph-bright">@</text>
+      <text x="955" y="68" class="matrix-char glyph-mid">0</text>
+      <text x="955" y="80.5" class="matrix-char glyph-dim">l</text>
+      <text x="955" y="93" class="matrix-char glyph-dim">:</text>
+      <text x="955" y="105.5" class="matrix-char glyph-mid">f</text>
+      <text x="955" y="118" class="matrix-char glyph-bright">#</text>
+      <text x="955" y="130.5" class="matrix-char glyph-bright">8</text>
+      <text x="955" y="143" class="matrix-char glyph-mid">L</text>
+      <text x="955" y="155.5" class="matrix-char glyph-dim">;</text>
+      <text x="955" y="168" class="matrix-char glyph-dim">.</text>
+      <text x="955" y="180.5" class="matrix-char glyph-bright">@</text>
+      <text x="955" y="193" class="matrix-char glyph-bright">%</text>
+      <text x="955" y="205.5" class="matrix-char glyph-mid">C</text>
+      <text x="955" y="218" class="matrix-char glyph-dim">t</text>
+      <text x="955" y="230.5" class="matrix-char glyph-dim">:</text>
+      <text x="955" y="243" class="matrix-char glyph-mid">G</text>
+      <text x="955" y="255.5" class="matrix-char glyph-bright">#</text>
+      <text x="955" y="268" class="matrix-char glyph-bright">8</text>
+      <text x="955" y="280.5" class="matrix-char glyph-mid">i</text>
+    </g>
+
+    <g class="col-med" style="animation-delay: -2.6s;">
+      <text x="974" y="18" class="matrix-char glyph-mid">8</text>
+      <text x="974" y="30.5" class="matrix-char glyph-bright">@</text>
+      <text x="974" y="43" class="matrix-char glyph-bright">%</text>
+      <text x="974" y="55.5" class="matrix-char glyph-mid">L</text>
+      <text x="974" y="68" class="matrix-char glyph-dim">t</text>
+      <text x="974" y="80.5" class="matrix-char glyph-dim">.</text>
+      <text x="974" y="93" class="matrix-char glyph-mid">0</text>
+      <text x="974" y="105.5" class="matrix-char glyph-bright">#</text>
+      <text x="974" y="118" class="matrix-char glyph-bright">@</text>
+      <text x="974" y="130.5" class="matrix-char glyph-mid">f</text>
+      <text x="974" y="143" class="matrix-char glyph-dim">;</text>
+      <text x="974" y="155.5" class="matrix-char glyph-dim">:</text>
+      <text x="974" y="168" class="matrix-char glyph-mid">i</text>
+      <text x="974" y="180.5" class="matrix-char glyph-bright">8</text>
+      <text x="974" y="193" class="matrix-char glyph-bright">%</text>
+      <text x="974" y="205.5" class="matrix-char glyph-mid">C</text>
+      <text x="974" y="218" class="matrix-char glyph-dim">l</text>
+      <text x="974" y="230.5" class="matrix-char glyph-dim">.</text>
+      <text x="974" y="243" class="matrix-char glyph-bright">#</text>
+      <text x="974" y="255.5" class="matrix-char glyph-bright">@</text>
+      <text x="974" y="268" class="matrix-char glyph-mid">G</text>
+      <text x="974" y="280.5" class="matrix-char glyph-dim">t</text>
+    </g>
+
+    <g class="col-fast" style="animation-delay: -3.8s;">
+      <text x="993" y="18" class="matrix-char glyph-dim">:</text>
+      <text x="993" y="30.5" class="matrix-char glyph-dim">.</text>
+      <text x="993" y="43" class="matrix-char glyph-mid">f</text>
+      <text x="993" y="55.5" class="matrix-char glyph-bright">#</text>
+      <text x="993" y="68" class="matrix-char glyph-bright">@</text>
+      <text x="993" y="80.5" class="matrix-char glyph-mid">8</text>
+      <text x="993" y="93" class="matrix-char glyph-dim">i</text>
+      <text x="993" y="105.5" class="matrix-char glyph-dim">;</text>
+      <text x="993" y="118" class="matrix-char glyph-bright">%</text>
+      <text x="993" y="130.5" class="matrix-char glyph-bright">@</text>
+      <text x="993" y="143" class="matrix-char glyph-mid">0</text>
+      <text x="993" y="155.5" class="matrix-char glyph-dim">L</text>
+      <text x="993" y="168" class="matrix-char glyph-dim">.</text>
+      <text x="993" y="180.5" class="matrix-char glyph-mid">t</text>
+      <text x="993" y="193" class="matrix-char glyph-bright">#</text>
+      <text x="993" y="205.5" class="matrix-char glyph-bright">8</text>
+      <text x="993" y="218" class="matrix-char glyph-mid">C</text>
+      <text x="993" y="230.5" class="matrix-char glyph-dim">l</text>
+      <text x="993" y="243" class="matrix-char glyph-dim">:</text>
+      <text x="993" y="255.5" class="matrix-char glyph-mid">G</text>
+      <text x="993" y="268" class="matrix-char glyph-bright">@</text>
+      <text x="993" y="280.5" class="matrix-char glyph-bright">%</text>
+    </g>
+
+    <g class="col-slow" style="animation-delay: -0.9s;">
+      <text x="1012" y="18" class="matrix-char glyph-bright">%</text>
+      <text x="1012" y="30.5" class="matrix-char glyph-bright">@</text>
+      <text x="1012" y="43" class="matrix-char glyph-mid">G</text>
+      <text x="1012" y="55.5" class="matrix-char glyph-dim">l</text>
+      <text x="1012" y="68" class="matrix-char glyph-dim">.</text>
+      <text x="1012" y="80.5" class="matrix-char glyph-mid">t</text>
+      <text x="1012" y="93" class="matrix-char glyph-bright">#</text>
+      <text x="1012" y="105.5" class="matrix-char glyph-bright">8</text>
+      <text x="1012" y="118" class="matrix-char glyph-mid">L</text>
+      <text x="1012" y="130.5" class="matrix-char glyph-dim">i</text>
+      <text x="1012" y="143" class="matrix-char glyph-dim">;</text>
+      <text x="1012" y="155.5" class="matrix-char glyph-mid">0</text>
+      <text x="1012" y="168" class="matrix-char glyph-bright">@</text>
+      <text x="1012" y="180.5" class="matrix-char glyph-bright">%</text>
+      <text x="1012" y="193" class="matrix-char glyph-mid">f</text>
+      <text x="1012" y="205.5" class="matrix-char glyph-dim">:</text>
+      <text x="1012" y="218" class="matrix-char glyph-dim">.</text>
+      <text x="1012" y="230.5" class="matrix-char glyph-mid">C</text>
+      <text x="1012" y="243" class="matrix-char glyph-bright">#</text>
+      <text x="1012" y="255.5" class="matrix-char glyph-bright">8</text>
+      <text x="1012" y="268" class="matrix-char glyph-mid">l</text>
+      <text x="1012" y="280.5" class="matrix-char glyph-dim">t</text>
+    </g>
+
+    <g class="col-med" style="animation-delay: -5.9s;">
+      <text x="1031" y="18" class="matrix-char glyph-mid">f</text>
+      <text x="1031" y="30.5" class="matrix-char glyph-bright">8</text>
+      <text x="1031" y="43" class="matrix-char glyph-bright">@</text>
+      <text x="1031" y="55.5" class="matrix-char glyph-mid">#</text>
+      <text x="1031" y="68" class="matrix-char glyph-dim">i</text>
+      <text x="1031" y="80.5" class="matrix-char glyph-dim">.</text>
+      <text x="1031" y="93" class="matrix-char glyph-mid">L</text>
+      <text x="1031" y="105.5" class="matrix-char glyph-bright">%</text>
+      <text x="1031" y="118" class="matrix-char glyph-bright">@</text>
+      <text x="1031" y="130.5" class="matrix-char glyph-mid">0</text>
+      <text x="1031" y="143" class="matrix-char glyph-dim">l</text>
+      <text x="1031" y="155.5" class="matrix-char glyph-dim">:</text>
+      <text x="1031" y="168" class="matrix-char glyph-mid">t</text>
+      <text x="1031" y="180.5" class="matrix-char glyph-bright">#</text>
+      <text x="1031" y="193" class="matrix-char glyph-bright">8</text>
+      <text x="1031" y="205.5" class="matrix-char glyph-mid">G</text>
+      <text x="1031" y="218" class="matrix-char glyph-dim">;</text>
+      <text x="1031" y="230.5" class="matrix-char glyph-dim">.</text>
+      <text x="1031" y="243" class="matrix-char glyph-mid">C</text>
+      <text x="1031" y="255.5" class="matrix-char glyph-bright">@</text>
+      <text x="1031" y="268" class="matrix-char glyph-bright">%</text>
+      <text x="1031" y="280.5" class="matrix-char glyph-mid">f</text>
+    </g>
+
+    <g class="col-fast" style="animation-delay: -2.3s;">
+      <text x="1050" y="18" class="matrix-char glyph-dim">;</text>
+      <text x="1050" y="30.5" class="matrix-char glyph-mid">t</text>
+      <text x="1050" y="43" class="matrix-char glyph-bright">#</text>
+      <text x="1050" y="55.5" class="matrix-char glyph-bright">@</text>
+      <text x="1050" y="68" class="matrix-char glyph-mid">8</text>
+      <text x="1050" y="80.5" class="matrix-char glyph-dim">i</text>
+      <text x="1050" y="93" class="matrix-char glyph-dim">.</text>
+      <text x="1050" y="105.5" class="matrix-char glyph-mid">L</text>
+      <text x="1050" y="118" class="matrix-char glyph-bright">%</text>
+      <text x="1050" y="130.5" class="matrix-char glyph-bright">@</text>
+      <text x="1050" y="143" class="matrix-char glyph-mid">G</text>
+      <text x="1050" y="155.5" class="matrix-char glyph-dim">l</text>
+      <text x="1050" y="168" class="matrix-char glyph-dim">:</text>
+      <text x="1050" y="180.5" class="matrix-char glyph-bright">#</text>
+      <text x="1050" y="193" class="matrix-char glyph-bright">8</text>
+      <text x="1050" y="205.5" class="matrix-char glyph-mid">f</text>
+      <text x="1050" y="218" class="matrix-char glyph-dim">;</text>
+      <text x="1050" y="230.5" class="matrix-char glyph-dim">.</text>
+      <text x="1050" y="243" class="matrix-char glyph-mid">0</text>
+      <text x="1050" y="255.5" class="matrix-char glyph-bright">@</text>
+      <text x="1050" y="268" class="matrix-char glyph-bright">%</text>
+      <text x="1050" y="280.5" class="matrix-char glyph-mid">C</text>
+    </g>
+
+    <g class="col-slow" style="animation-delay: -4.1s;">
+      <text x="1069" y="18" class="matrix-char glyph-bright">@</text>
+      <text x="1069" y="30.5" class="matrix-char glyph-bright">%</text>
+      <text x="1069" y="43" class="matrix-char glyph-mid">8</text>
+      <text x="1069" y="55.5" class="matrix-char glyph-dim">0</text>
+      <text x="1069" y="68" class="matrix-char glyph-dim">:</text>
+      <text x="1069" y="80.5" class="matrix-char glyph-mid">t</text>
+      <text x="1069" y="93" class="matrix-char glyph-bright">#</text>
+      <text x="1069" y="105.5" class="matrix-char glyph-bright">@</text>
+      <text x="1069" y="118" class="matrix-char glyph-mid">L</text>
+      <text x="1069" y="130.5" class="matrix-char glyph-dim">i</text>
+      <text x="1069" y="143" class="matrix-char glyph-dim">.</text>
+      <text x="1069" y="155.5" class="matrix-char glyph-mid">C</text>
+      <text x="1069" y="168" class="matrix-char glyph-bright">8</text>
+      <text x="1069" y="180.5" class="matrix-char glyph-mid">f</text>
+      <text x="1069" y="193" class="matrix-char glyph-dim">;</text>
+      <text x="1069" y="205.5" class="matrix-char glyph-bright">%</text>
+      <text x="1069" y="218" class="matrix-char glyph-bright">@</text>
+      <text x="1069" y="230.5" class="matrix-char glyph-mid">G</text>
+      <text x="1069" y="243" class="matrix-char glyph-dim">l</text>
+      <text x="1069" y="255.5" class="matrix-char glyph-dim">:</text>
+      <text x="1069" y="268" class="matrix-char glyph-mid">t</text>
+      <text x="1069" y="280.5" class="matrix-char glyph-bright">#</text>
+    </g>
+
+    <g class="col-med" style="animation-delay: -1.7s;">
+      <text x="1088" y="18" class="matrix-char glyph-mid">l</text>
+      <text x="1088" y="30.5" class="matrix-char glyph-bright">8</text>
+      <text x="1088" y="43" class="matrix-char glyph-bright">@</text>
+      <text x="1088" y="55.5" class="matrix-char glyph-mid">#</text>
+      <text x="1088" y="68" class="matrix-char glyph-dim">f</text>
+      <text x="1088" y="80.5" class="matrix-char glyph-dim">:</text>
+      <text x="1088" y="93" class="matrix-char glyph-mid">i</text>
+      <text x="1088" y="105.5" class="matrix-char glyph-bright">%</text>
+      <text x="1088" y="118" class="matrix-char glyph-bright">@</text>
+      <text x="1088" y="130.5" class="matrix-char glyph-mid">0</text>
+      <text x="1088" y="143" class="matrix-char glyph-dim">;</text>
+      <text x="1088" y="155.5" class="matrix-char glyph-dim">.</text>
+      <text x="1088" y="168" class="matrix-char glyph-mid">t</text>
+      <text x="1088" y="180.5" class="matrix-char glyph-bright">#</text>
+      <text x="1088" y="193" class="matrix-char glyph-bright">8</text>
+      <text x="1088" y="205.5" class="matrix-char glyph-mid">L</text>
+      <text x="1088" y="218" class="matrix-char glyph-dim">i</text>
+      <text x="1088" y="230.5" class="matrix-char glyph-dim">:</text>
+      <text x="1088" y="243" class="matrix-char glyph-mid">C</text>
+      <text x="1088" y="255.5" class="matrix-char glyph-bright">@</text>
+      <text x="1088" y="268" class="matrix-char glyph-bright">%</text>
+      <text x="1088" y="280.5" class="matrix-char glyph-mid">f</text>
+    </g>
+
+    <g class="col-fast" style="animation-delay: -5.3s;">
+      <text x="1107" y="18" class="matrix-char glyph-bright">%</text>
+      <text x="1107" y="30.5" class="matrix-char glyph-bright">@</text>
+      <text x="1107" y="43" class="matrix-char glyph-mid">0</text>
+      <text x="1107" y="55.5" class="matrix-char glyph-dim">l</text>
+      <text x="1107" y="68" class="matrix-char glyph-dim">.</text>
+      <text x="1107" y="80.5" class="matrix-char glyph-mid">8</text>
+      <text x="1107" y="93" class="matrix-char glyph-bright">#</text>
+      <text x="1107" y="105.5" class="matrix-char glyph-bright">@</text>
+      <text x="1107" y="118" class="matrix-char glyph-mid">f</text>
+      <text x="1107" y="130.5" class="matrix-char glyph-dim">;</text>
+      <text x="1107" y="143" class="matrix-char glyph-dim">:</text>
+      <text x="1107" y="155.5" class="matrix-char glyph-mid">i</text>
+      <text x="1107" y="168" class="matrix-char glyph-bright">%</text>
+      <text x="1107" y="180.5" class="matrix-char glyph-bright">8</text>
+      <text x="1107" y="193" class="matrix-char glyph-mid">L</text>
+      <text x="1107" y="205.5" class="matrix-char glyph-dim">t</text>
+      <text x="1107" y="218" class="matrix-char glyph-dim">.</text>
+      <text x="1107" y="230.5" class="matrix-char glyph-bright">@</text>
+      <text x="1107" y="243" class="matrix-char glyph-bright">#</text>
+      <text x="1107" y="255.5" class="matrix-char glyph-mid">G</text>
+      <text x="1107" y="268" class="matrix-char glyph-dim">l</text>
+      <text x="1107" y="280.5" class="matrix-char glyph-dim">;</text>
+    </g>
+
+    <g class="col-slow" style="animation-delay: -2.9s;">
+      <text x="1126" y="18" class="matrix-char glyph-dim">.</text>
+      <text x="1126" y="30.5" class="matrix-char glyph-mid">i</text>
+      <text x="1126" y="43" class="matrix-char glyph-bright">%</text>
+      <text x="1126" y="55.5" class="matrix-char glyph-bright">@</text>
+      <text x="1126" y="68" class="matrix-char glyph-mid">0</text>
+      <text x="1126" y="80.5" class="matrix-char glyph-dim">l</text>
+      <text x="1126" y="93" class="matrix-char glyph-dim">:</text>
+      <text x="1126" y="105.5" class="matrix-char glyph-mid">f</text>
+      <text x="1126" y="118" class="matrix-char glyph-bright">#</text>
+      <text x="1126" y="130.5" class="matrix-char glyph-bright">8</text>
+      <text x="1126" y="143" class="matrix-char glyph-mid">L</text>
+      <text x="1126" y="155.5" class="matrix-char glyph-dim">;</text>
+      <text x="1126" y="168" class="matrix-char glyph-dim">.</text>
+      <text x="1126" y="180.5" class="matrix-char glyph-bright">@</text>
+      <text x="1126" y="193" class="matrix-char glyph-bright">%</text>
+      <text x="1126" y="205.5" class="matrix-char glyph-mid">C</text>
+      <text x="1126" y="218" class="matrix-char glyph-dim">t</text>
+      <text x="1126" y="230.5" class="matrix-char glyph-dim">:</text>
+      <text x="1126" y="243" class="matrix-char glyph-mid">G</text>
+      <text x="1126" y="255.5" class="matrix-char glyph-bright">#</text>
+      <text x="1126" y="268" class="matrix-char glyph-bright">8</text>
+      <text x="1126" y="280.5" class="matrix-char glyph-mid">i</text>
+    </g>
+
+    <g class="col-med" style="animation-delay: -4.5s;">
+      <text x="1145" y="18" class="matrix-char glyph-mid">8</text>
+      <text x="1145" y="30.5" class="matrix-char glyph-bright">@</text>
+      <text x="1145" y="43" class="matrix-char glyph-bright">%</text>
+      <text x="1145" y="55.5" class="matrix-char glyph-mid">L</text>
+      <text x="1145" y="68" class="matrix-char glyph-dim">t</text>
+      <text x="1145" y="80.5" class="matrix-char glyph-dim">.</text>
+      <text x="1145" y="93" class="matrix-char glyph-mid">0</text>
+      <text x="1145" y="105.5" class="matrix-char glyph-bright">#</text>
+      <text x="1145" y="118" class="matrix-char glyph-bright">@</text>
+      <text x="1145" y="130.5" class="matrix-char glyph-mid">f</text>
+      <text x="1145" y="143" class="matrix-char glyph-dim">;</text>
+      <text x="1145" y="155.5" class="matrix-char glyph-dim">:</text>
+      <text x="1145" y="168" class="matrix-char glyph-mid">i</text>
+      <text x="1145" y="180.5" class="matrix-char glyph-bright">8</text>
+      <text x="1145" y="193" class="matrix-char glyph-bright">%</text>
+      <text x="1145" y="205.5" class="matrix-char glyph-mid">C</text>
+      <text x="1145" y="218" class="matrix-char glyph-dim">l</text>
+      <text x="1145" y="230.5" class="matrix-char glyph-dim">.</text>
+      <text x="1145" y="243" class="matrix-char glyph-bright">#</text>
+      <text x="1145" y="255.5" class="matrix-char glyph-bright">@</text>
+      <text x="1145" y="268" class="matrix-char glyph-mid">G</text>
+      <text x="1145" y="280.5" class="matrix-char glyph-dim">t</text>
+    </g>
+
+    <g class="col-fast" style="animation-delay: -0.4s;">
+      <text x="1164" y="18" class="matrix-char glyph-bright">%</text>
+      <text x="1164" y="30.5" class="matrix-char glyph-bright">@</text>
+      <text x="1164" y="43" class="matrix-char glyph-mid">G</text>
+      <text x="1164" y="55.5" class="matrix-char glyph-dim">l</text>
+      <text x="1164" y="68" class="matrix-char glyph-dim">.</text>
+      <text x="1164" y="80.5" class="matrix-char glyph-mid">t</text>
+      <text x="1164" y="93" class="matrix-char glyph-bright">#</text>
+      <text x="1164" y="105.5" class="matrix-char glyph-bright">8</text>
+      <text x="1164" y="118" class="matrix-char glyph-mid">L</text>
+      <text x="1164" y="130.5" class="matrix-char glyph-dim">i</text>
+      <text x="1164" y="143" class="matrix-char glyph-dim">;</text>
+      <text x="1164" y="155.5" class="matrix-char glyph-mid">0</text>
+      <text x="1164" y="168" class="matrix-char glyph-bright">@</text>
+      <text x="1164" y="180.5" class="matrix-char glyph-bright">%</text>
+      <text x="1164" y="193" class="matrix-char glyph-mid">f</text>
+      <text x="1164" y="205.5" class="matrix-char glyph-dim">:</text>
+      <text x="1164" y="218" class="matrix-char glyph-dim">.</text>
+      <text x="1164" y="230.5" class="matrix-char glyph-mid">C</text>
+      <text x="1164" y="243" class="matrix-char glyph-bright">#</text>
+      <text x="1164" y="255.5" class="matrix-char glyph-bright">8</text>
+      <text x="1164" y="268" class="matrix-char glyph-mid">l</text>
+      <text x="1164" y="280.5" class="matrix-char glyph-dim">t</text>
+    </g>
+
+    
+    <rect x="24" y="24" width="1152" height="252" fill="url(#centerVignette)" />
+  </g>
+
+  
+  <text x="600" y="148" text-anchor="middle" class="title-dots">GUILLERMO ALIAGA</text>
+
+  
+  <text x="600" y="188" text-anchor="middle" class="subtitle-dots">FULLSTACK DEVELOPER</text>
+</svg>
