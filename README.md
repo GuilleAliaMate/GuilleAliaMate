@@ -42,7 +42,7 @@
 
 </div>
 
----
+<img src="assets/page-separator.svg" width="100%" alt=""/>
 
 ### `$ whoami`
 
@@ -57,7 +57,7 @@ Infra:     as code                  # nothing clicked together in a console
 Origin:    enterprise N2 support    # that's why I debug fast
 ```
 
----
+<img src="assets/page-separator.svg" width="100%" alt=""/>
 
 ### `$ ps aux | grep lab`
 
@@ -78,7 +78,7 @@ slide-presenter   running   keyboard-driven slides on Remotion, with synthesized
 | **`portfolio-v2`** | A custom GLSL gravitational-lensing shader, a Blender disk of orbs generated with Python scripts, and a 1-bit halftone renderer. Next.js 16 and React 19, with no runtime dependencies beyond them. |
 | **`slide-presenter`** | A slide engine built on Remotion's `<Player>`: one file per slide, playback that pauses at steps, and sound effects synthesized in code. I use it for my AWS and load-balancing courses. |
 
----
+<img src="assets/page-separator.svg" width="100%" alt=""/>
 
 ### `$ cat stack.yml`
 
@@ -90,7 +90,7 @@ infra:    [aws, terraform, ansible, docker, github-actions, localstack]
 tooling:  [blender, remotion, maplibre]
 ```
 
----
+<img src="assets/page-separator.svg" width="100%" alt=""/>
 
 ### `$ cat now.txt`
 
@@ -98,7 +98,7 @@ tooling:  [blender, remotion, maplibre]
 - Pushing the 3D side further: shaders, Three.js and generated models
 - Turning my lab projects into things I can write about
 
----
+<img src="assets/page-separator.svg" width="100%" alt=""/>
 
 ```console
 $ echo $STATUS
