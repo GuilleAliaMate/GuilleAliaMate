@@ -18,7 +18,29 @@
 
 <br>
 
-<img src="https://skillicons.dev/icons?i=ts,py,nextjs,react,threejs,aws,terraform,ansible,docker,postgres,supabase,githubactions&perline=12" alt="Stack"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/typescript/ffffff"><img src="https://cdn.simpleicons.org/typescript/000000" width="36" height="36" alt="TypeScript"/></picture>
+&nbsp;&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/python/ffffff"><img src="https://cdn.simpleicons.org/python/000000" width="36" height="36" alt="Python"/></picture>
+&nbsp;&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/nextdotjs/ffffff"><img src="https://cdn.simpleicons.org/nextdotjs/000000" width="36" height="36" alt="Next.js"/></picture>
+&nbsp;&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/react/ffffff"><img src="https://cdn.simpleicons.org/react/000000" width="36" height="36" alt="React"/></picture>
+&nbsp;&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/threedotjs/ffffff"><img src="https://cdn.simpleicons.org/threedotjs/000000" width="36" height="36" alt="Three.js"/></picture>
+&nbsp;&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/aws-white.svg"><img src="./assets/aws-black.svg" width="36" height="36" alt="AWS"/></picture>
+&nbsp;&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/terraform/ffffff"><img src="https://cdn.simpleicons.org/terraform/000000" width="36" height="36" alt="Terraform"/></picture>
+&nbsp;&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/ansible/ffffff"><img src="https://cdn.simpleicons.org/ansible/000000" width="36" height="36" alt="Ansible"/></picture>
+&nbsp;&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/docker/ffffff"><img src="https://cdn.simpleicons.org/docker/000000" width="36" height="36" alt="Docker"/></picture>
+&nbsp;&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/postgresql/ffffff"><img src="https://cdn.simpleicons.org/postgresql/000000" width="36" height="36" alt="PostgreSQL"/></picture>
+&nbsp;&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/supabase/ffffff"><img src="https://cdn.simpleicons.org/supabase/000000" width="36" height="36" alt="Supabase"/></picture>
+&nbsp;&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/githubactions/ffffff"><img src="https://cdn.simpleicons.org/githubactions/000000" width="36" height="36" alt="GitHub Actions"/></picture>
 
 </div>
 
