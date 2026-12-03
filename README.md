@@ -1,20 +1,86 @@
-<p align="center">
-  <img src="banner.svg" alt="Guillermo Aliaga, Fullstack Developer" width="100%" />
-</p>
+<!-- ══════════════════════════════════════════════════════════════════════════ -->
+<!--  Theme: Signal Black  •  Accent: #ffb000  •  Author: Guillermo Aliaga      -->
+<!-- ══════════════════════════════════════════════════════════════════════════ -->
 
-Full Stack & IoT developer (TypeScript, Python). I like following the signal all the way down: from a satellite fix on a moving taxi to the ad on its screen.
+<div align="center">
 
-## What I build
+<img src="banner.svg" width="100%" alt="Guillermo Aliaga, Fullstack Developer"/>
 
-- **heavy-iot**: IoT fleet console with a 3D device viewer (Next.js, Three.js, Docker, Terraform, Python)
-- **birds-eye**: real-time GIS on MapLibre, Supabase Realtime and PostGIS
-- **portfolio-v2**: Next.js portfolio with a live WebGL black hole and a custom GLSL shader
-- **Remotion**: a TypeScript slide presenter for my AWS courses
+**`TypeScript`** · **`Python`** · **`IoT`** · **`Infrastructure as Code`** · **`WebGL`**
 
-## Toolbox
+<sub>Full Stack & IoT Developer · from satellite fix to the screen</sub>
 
-TypeScript · Python · Next.js · React · Three.js · WebGL · AWS · Terraform · Ansible · Docker · GitHub Actions · PostgreSQL · PostGIS · Supabase
+<br>
 
-## Now
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3000&pause=1000&color=FFB000&center=true&vCenter=true&repeat=true&width=560&lines=%24+ansible-playbook+site.yml;%24+terraform+plan+-out%3Dtfplan;%24+docker+compose+up+-d;%24+npm+run+build+%26%26+git+push" alt="Typing SVG" />
+</a>
 
-Preparing the AWS Certified Cloud Practitioner. Open to Full Stack, Cloud and Forward Deployed Engineer roles.
+<br><br>
+
+<img src="https://skillicons.dev/icons?i=ts,py,nextjs,react,threejs,aws,terraform,ansible,docker,postgres,supabase,githubactions&perline=12" alt="Stack"/>
+
+</div>
+
+---
+
+### `$ whoami`
+
+Most developers stop at the API. I like following the signal all the way down: from a satellite fix on a moving taxi to the ad on its screen.
+
+I work as a Full Stack & IoT developer at a taxi-screen advertising startup, where live GPS positions decide which ad each screen shows. On my own I build the tools around that world: fleet consoles, real-time maps, and a few things that are just fun to look at. I'm preparing the **AWS Certified Cloud Practitioner**.
+
+```yaml
+Role:      full stack + iot         # web on top, devices underneath
+Signal:    gps → cloud → screen     # the whole chain, not one layer
+Infra:     as code                  # nothing clicked together in a console
+Origin:    enterprise N2 support    # that's why I debug fast
+```
+
+---
+
+### `$ ps aux | grep lab`
+
+```console
+NAME              STATUS    WHAT
+heavy-iot         running   fleet console: Ansible runs from the browser, live output, 3D viewer
+birds-eye         running   real-time GIS on MapLibre, Supabase Realtime and PostGIS
+countdown-player  running   a countdown page that survives a wrong clock and a dropped connection
+portfolio-v2      running   a WebGL black hole drawn as a 1-bit halftone picture
+slide-presenter   running   keyboard-driven slides on Remotion, with synthesized sound effects
+```
+
+| Project | Why it's interesting |
+| --- | --- |
+| **`heavy-iot`** | One console to provision and monitor an IoT fleet. Ansible playbooks run from the browser and stream live output over Socket.IO. PostgreSQL 16 and LocalStack DynamoDB in Docker Compose, the DynamoDB table in Terraform, CI/CD on GitHub Actions, a Three.js (React Three Fiber) device viewer, and 14 written architecture decisions. |
+| **`birds-eye`** | Devices share their GPS every 3 seconds through Supabase Realtime. The cell-tower map uses PostGIS with bounded spatial queries, native MapLibre clusters and stale-response protection, with SQL migrations covered by transactional database tests. A streaming importer loads public cell data without loading it all into memory. |
+| **`countdown-player`** | A static page for kiosk screens. It asks a time API for the real time, corrects for the round trip, then counts with the browser's steady timer, so it keeps going if the connection drops. If the clock is clearly wrong and no sync has worked yet, it shows `--` instead of a wrong number. |
+| **`portfolio-v2`** | A custom GLSL gravitational-lensing shader, a Blender disk of orbs generated with Python scripts, and a 1-bit halftone renderer. Next.js 16 and React 19, with no runtime dependencies beyond them. |
+| **`slide-presenter`** | A slide engine built on Remotion's `<Player>`: one file per slide, playback that pauses at steps, and sound effects synthesized in code. I use it for my AWS and load-balancing courses. |
+
+---
+
+### `$ cat stack.yml`
+
+```yaml
+web:      [typescript, next.js, react, tailwind, three.js, webgl, glsl]
+backend:  [node, express, socket.io, python]
+data:     [postgresql, postgis, supabase, dynamodb, influxdb]
+infra:    [aws, terraform, ansible, docker, github-actions, localstack]
+tooling:  [blender, remotion, maplibre]
+```
+
+---
+
+### `$ cat now.txt`
+
+- Studying for the **AWS Certified Cloud Practitioner**
+- Pushing the 3D side further: shaders, Three.js and generated models
+- Turning my lab projects into things I can write about
+
+---
+
+```console
+$ echo $STATUS
+open to full stack, cloud and forward deployed engineer roles
+```
