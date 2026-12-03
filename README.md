@@ -16,7 +16,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3000&pause=1000&color=FFB000&center=true&vCenter=true&repeat=true&width=560&lines=%24+ansible-playbook+site.yml;%24+terraform+plan+-out%3Dtfplan;%24+docker+compose+up+-d;%24+npm+run+build+%26%26+git+push" alt="Typing SVG" />
 </a>
 
-<br><br>
+<br>
 
 <img src="https://skillicons.dev/icons?i=ts,py,nextjs,react,threejs,aws,terraform,ansible,docker,postgres,supabase,githubactions&perline=12" alt="Stack"/>
 
