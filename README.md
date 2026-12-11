@@ -8,8 +8,6 @@
 
 **`TypeScript`** · **`Python`** · **`AWS`** · **`IoT`** · **`Claude Code`** · **`Terraform`** · **`Docker`** · **`WebGL`**
 
-<sub>Full Stack & IoT Developer · Exceeding the limits</sub>
-
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3000&pause=1000&color=ffffff&center=true&vCenter=true&repeat=true&width=560&lines=%24+ansible-playbook+site.yml;%24+terraform+plan+-out%3Dtfplan;%24+docker+compose+up+-d;%24+npm+run+build+%26%26+git+push" alt="Typing SVG" />
 </a>
